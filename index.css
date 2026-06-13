@@ -1,0 +1,83 @@
+/* Name: JISEH GUSTAV NDIMONGANG */
+/* Matricule: Uba24pb061 */
+/*section: this is the optional stylesheet for the homepage */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body { 
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #f9f9f6 0%, #f1f1e8 100%);
+    padding: 20px;
+}
+
+/* Container Card UI */
+.main-card {
+    background-color: #ffffff;
+    max-width: 550px;
+    width: 100%;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    border: 1px solid rgba(164, 164, 0, 0.1);
+}
+
+/* Typography Styling */
+h1 { 
+    color: #A4A400; 
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+}
+
+.divider { 
+    width: 60px; 
+    height: 4px;
+    background-color: #A4A400; 
+    margin: 0 auto 24px auto;
+    border-radius: 2px;
+}
+
+p { 
+    color: #555555; 
+    line-height: 1.7; 
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+}
+
+/* Modern CTA Button Styling */
+.recipe-link-container { 
+    margin-top: 32px; 
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #A4A400;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 28px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 12px rgba(164, 164, 0, 0.2);
+}
+
+/* UI Interactions */
+.btn-primary:hover {
+    background-color: #858500;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(164, 164, 0, 0.3);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}

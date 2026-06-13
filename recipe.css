@@ -1,0 +1,52 @@
+/*
+ * Name: [JISEH GUSTAV]
+ * Assignment: CSSE 290 Homework Assignment 1: Recipe
+ * Description: Stylesheet for the Grandma's Lemon Meringue Pie recipe.
+ */
+
+body {
+    background-color: white;
+    color: #404040;
+    font-family: Georgia, Garamond, serif;
+    font-size: 11pt;
+    /* Extra Feature 1: Background */
+    background-image: url('silverware.jpg');
+    background-repeat: repeat;
+    background-attachment: fixed;
+}
+
+h1, h2 {
+    color: #A4A400;
+    background-color: #F0F0F0;
+    font-family: "Lucida Sans Unicode", Helvetica, Arial, sans-serif;
+    text-decoration: underline;
+    /* Extra Feature 4: Wide headings */
+    letter-spacing: 0.25em;
+}
+
+h1 {
+    text-align: center;
+    font-size: 22pt;
+    font-weight: bold;
+}
+
+h2 {
+    text-align: left;
+    font-size: 18pt;
+    font-weight: normal;
+}
+
+a {
+    color: #A4A400;
+}
+
+blockquote {
+    font-style: italic;
+    background-color: #FFFFA8;
+    margin-left: 40px;
+    padding: 10px;
+}
+
+pre {
+    font-family: monospace;
+}
